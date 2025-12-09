@@ -1,0 +1,7 @@
+datasets
+transformers
+rouge-score
+sentencepiece
+accelerate
+torch
+scikit-learn
